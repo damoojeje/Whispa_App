@@ -1,4 +1,12 @@
 # src/whispa_app/main.py
+"""
+Whispa App - Audio Transcription & Translation Desktop GUI
+
+Copyright (c) 2025 Damilare Eniolabi
+Licensed under: Custom Personal and Academic Use License
+
+For commercial use, please contact: damilareeniolabi@gmail.com
+"""
 
 import sys
 import os

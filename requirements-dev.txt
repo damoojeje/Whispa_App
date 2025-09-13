@@ -1,0 +1,46 @@
+# Development Dependencies for Whispa App
+# Testing Framework
+pytest>=7.0
+pytest-cov>=4.0
+pytest-mock>=3.10.0
+pytest-asyncio>=0.21.0
+
+# Code Quality Tools
+black>=23.0
+isort>=5.12
+flake8>=6.0
+mypy>=1.0
+
+# Pre-commit Hooks
+pre-commit>=3.0
+
+# Development Tools
+build>=0.10
+twine>=4.0
+wheel>=0.40
+
+# Documentation
+sphinx>=6.0
+sphinx-rtd-theme>=1.0
+
+# Enhanced Features Dependencies (Phase 3+)
+# Audio Processing
+yt-dlp>=2023.12.30
+requests>=2.31.0
+numpy>=1.24.0
+librosa>=0.10.0
+noisereduce>=3.0.0
+soundfile>=0.12.0
+pydub>=0.25.0
+
+# Speaker Identification
+pyannote.audio>=3.1.0
+resemblyzer>=0.1.1
+whisperx>=3.1.0
+speechbrain>=0.5.0
+
+# Installation Notes:
+# 1. Install PyTorch first: pip install torch --index-url https://download.pytorch.org/whl/cpu
+# 2. For GPU support: pip install torch --index-url https://download.pytorch.org/whl/cu118
+# 3. Some packages may require additional system dependencies
+# 4. pyannote.audio requires Hugging Face authentication token
