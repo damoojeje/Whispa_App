@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "whispa_app"
-version = "2.1.0"
+version = "2.2.1"
 description = "GUI for Whisper transcription & MarianMT translation"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "Custom Personal and Academic Use License" }
 authors = [
   { name = "Damilare Eniolabi", email = "damilareeniolabi@gmail.com" }
 ]

@@ -6,7 +6,7 @@ README = (HERE / "README.md").read_text(encoding="utf-8")
 
 setup(
     name="whispa_app",
-    version="2.1.0",
+    version="2.2.1",
     description="GUI for Whisper transcription & MarianMT translation",
     long_description=README,
     long_description_content_type="text/markdown",

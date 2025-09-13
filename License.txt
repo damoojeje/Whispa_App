@@ -1,12 +1,55 @@
-MIT License
+Whispa App Custom License
 
 Copyright (c) 2025 Damilare Eniolabi
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+PERSONAL AND ACADEMIC USE LICENSE
 
-[Full MIT text here]
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and distribute the Software for PERSONAL and ACADEMIC purposes only,
+subject to the following conditions:
+
+1. PERSONAL USE: The Software may be used by individuals for personal,
+   non-commercial purposes including but not limited to:
+   - Personal audio transcription and translation
+   - Educational learning and research
+   - Academic projects and coursework
+   - Open source contributions and modifications
+
+2. COMMERCIAL USE RESTRICTION: Commercial use of the Software is strictly
+   prohibited without explicit written permission from the copyright holder.
+   Commercial use includes but is not limited to:
+   - Using the Software in any business or commercial environment
+   - Providing transcription or translation services using this Software
+   - Incorporating the Software into commercial products or services
+   - Distributing the Software as part of a commercial package
+   - Using the Software to generate revenue or profit
+
+3. PERMISSION REQUEST: For commercial use, contact the copyright holder at
+   damilareeniolabi@gmail.com to request written permission. Commercial
+   licenses may be granted on a case-by-case basis and may include licensing fees.
+
+4. ATTRIBUTION: The above copyright notice and this permission notice shall be
+   included in all copies or substantial portions of the Software.
+
+5. MODIFICATIONS: You may modify the Software for personal use, but any
+   distribution of modified versions must:
+   - Include this license
+   - Clearly indicate the modifications made
+   - Not be used for commercial purposes without permission
+
+6. ACADEMIC RESEARCH: Academic institutions and researchers may use the
+   Software for research purposes, including in published research, provided
+   proper attribution is given.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+For commercial licensing inquiries, please contact:
+Email: damilareeniolabi@gmail.com
+Subject: Whispa App Commercial License Request
