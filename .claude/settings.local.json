@@ -8,7 +8,14 @@
       "Bash(git commit:*)",
       "Bash(git checkout:*)",
       "Bash(python:*)",
-      "Bash(tree:*)"
+      "Bash(tree:*)",
+      "Bash(pip install:*)",
+      "Bash(where python)",
+      "Bash(C:UserseniolAppDataLocalProgramsPythonPython313python.exe -m pip install -r requirements.txt)",
+      "Bash(\"C:\\Users\\eniol\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" -m pip install -r requirements.txt)",
+      "Bash(\"C:\\Users\\eniol\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" -m pip install numpy scipy)",
+      "Bash(\"C:\\Users\\eniol\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" -m pip install websockets matplotlib pyaudio)",
+      "Bash(\"C:\\Users\\eniol\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" -m pip install scikit-learn textstat)"
     ],
     "deny": [],
     "ask": []

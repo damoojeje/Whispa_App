@@ -3,7 +3,7 @@ import sys
 import logging
 from typing import Callable, Optional
 from transformers import MarianTokenizer, MarianMTModel, logging as hf_logging
-from .device import select_device
+from .device_manager import get_device_manager
 
 hf_logging.set_verbosity_error()
 

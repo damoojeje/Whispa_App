@@ -71,8 +71,21 @@ whispa_app_build_final/
 - **AI/ML**:
   - `faster-whisper` (>=0.7.0) - Optimized Whisper implementation
   - `transformers` (>=4.31.0) - Hugging Face ML library
-  - `torch` (>=2.0.1) - PyTorch for model inference
+  - `torch` (>=2.0.1) - PyTorch for model inference (CPU/GPU flexible)
 - **System**: `psutil` (>=5.9.0) - System monitoring
+- **Quality Enhancement**:
+  - `numpy` (>=1.21.0) - Numerical processing for audio analysis
+  - `scipy` (>=1.7.0) - Scientific computing for signal processing
+  - `librosa` (>=0.9.0) - Audio feature extraction and analysis
+  - `nltk` (>=3.8) - Natural language processing for translation enhancement
+  - `textstat` (>=0.7.0) - Text readability and quality analysis
+
+### GPU/CPU Flexibility Requirements
+- **Automatic Device Detection**: Smart detection of available GPU/CPU resources
+- **Dynamic Model Loading**: Load models on appropriate device based on availability
+- **User Device Selection**: Manual override for device preference
+- **Memory Management**: Intelligent handling of VRAM vs RAM usage
+- **Graceful Fallbacks**: Seamless fallback to CPU when GPU unavailable
 
 ### Model Architecture
 - **Transcription Models**: 5 Whisper variants (tiny → large)
